@@ -24,6 +24,7 @@ O app abre em **Principais**, uma seleção de 50 canais que começa com Globo R
 - Na lista, pressione **←** para ir às categorias. **↑ ↓** mostram os canais de cada grupo instantaneamente. Com **→** ou **OK**, entre na lista. Pressione **OK** no canal para assistir.
 - **→** no canal leva a Favoritar. Outra **→** leva a Fonte e qualidade. Use OK e as setas para escolher.
 - Na lista, segure as setas para acelerar ou use CH+/CH− para saltar oito posições. A disponibilidade das teclas CH depende da TV.
+- Se o sinal oscilar, o vídeo aguarda até 30 segundos na mesma tela. Se a fonte encerrar ou o tempo esgotar, use OK para tentar de novo, as setas para trocar de canal ou Voltar para sair.
 - Em tela cheia, OK pausa ou retoma, as setas trocam de canal e Voltar retorna à lista. Nas categorias, pressione Voltar duas vezes para sair.
 - Em **Buscar** procure em todas as categorias. Favoritos e recentes são mantidos nas atualizações.
 
