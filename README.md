@@ -15,9 +15,17 @@ Aplicativo independente para Android TV e Google TV a partir do Android 8. Preci
 https://github.com/jhonatanbeiral/danone-tv-releases/releases/latest/download/Danone-TV.apk
 ```
 
+## Encontre um canal
+
+O app abre em **Principais**, uma seleção de 50 canais que começa com Globo RJ, Record RJ, SBT RJ e Band RJ. O grupo **Rio de Janeiro** inclui também as afiliadas regionais. **Todos os canais** mantém a seleção no início e reúne as versões de uma emissora no botão de qualidade.
+
 ## Controle remoto
 
-Use as setas para navegar e OK para assistir. Em tela cheia, OK pausa ou retoma, as setas trocam de canal e Voltar retorna à lista. Para sair, pressione Voltar duas vezes na tela principal.
+- Na lista, pressione **←** para ir às categorias. **↑ ↓** mostram os canais de cada grupo instantaneamente. Com **→** ou **OK**, entre na lista. Pressione **OK** no canal para assistir.
+- **→** no canal leva a Favoritar. Outra **→** leva a Fonte e qualidade. Use OK e as setas para escolher.
+- Na lista, segure as setas para acelerar ou use CH+/CH− para saltar oito posições. A disponibilidade das teclas CH depende da TV.
+- Em tela cheia, OK pausa ou retoma, as setas trocam de canal e Voltar retorna à lista. Nas categorias, pressione Voltar duas vezes para sair.
+- Em **Buscar** procure em todas as categorias. Favoritos e recentes são mantidos nas atualizações.
 
 A aba Jogos prioriza Flamengo, Real Madrid e Barcelona. Horários de Brasília. Os placares da ESPN podem ter atraso ou ficar indisponíveis.
 
