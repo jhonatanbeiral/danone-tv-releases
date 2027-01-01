@@ -19,6 +19,8 @@ https://github.com/jhonatanbeiral/danone-tv-releases/releases/latest/download/Da
 
 O app abre em **Principais**, uma seleção de 50 canais que começa com Globo RJ, Record RJ, SBT RJ e Band RJ. O grupo **Rio de Janeiro** inclui também as afiliadas regionais. **Todos os canais** mantém a seleção no início e reúne as versões de uma emissora no botão de qualidade.
 
+Em **Internacionais**, os canais vêm do [eja.tv](https://eja.tv/). Busque pelo nome do canal ou do país. A disponibilidade pode variar por região e horário.
+
 ## Controle remoto
 
 - Na lista, pressione **←** para ir às categorias. **↑ ↓** mostram os canais de cada grupo instantaneamente. Com **→** ou **OK**, entre na lista. Pressione **OK** no canal para assistir.
